@@ -31,7 +31,6 @@ function Portrait({ index }: { index: number }) {
 }
 
 const passages = [...book.notes, ...book.letter];
-export const count = Math.max(book.photos.length, passages.length);
 export function Page({ number }: { number: number }) {
   const index = Math.floor((number - 1) / 2);
   const note = index < book.notes.length;

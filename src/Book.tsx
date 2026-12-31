@@ -1,6 +1,7 @@
 import { useEffect, useState, useRef } from "react";
 import { ArrowLeft, ArrowRight, RotateCcw, X } from "lucide-react";
-import { Binding, Page, count } from "./Pages";
+import { Binding, Page } from "./Pages";
+import { birthday, count } from "./birthday";
 import "./Book.css";
 
 const narrow = matchMedia("(max-aspect-ratio: 10/11), (max-width: 700px)");
@@ -9,19 +10,22 @@ export default function Book({ close }: { close: () => void }) {
   const [single, setSingle] = useState(narrow.matches);
   const [page, setPage] = useState(0);
   const start = useRef(0);
+  const opening = useRef<number>(0);
   const spread = Math.ceil(page / 2);
   const position = single ? page : spread;
   const total = single ? count * 2 : count;
-  const turn = (by: number) =>
+  const turn = (by: number) => {
+    clearTimeout(opening.current);
     setPage(Math.min(total, Math.max(0, position + by)) * (single ? 1 : 2));
+  };
   useEffect(() => {
     function adapt() {
       setSingle(narrow.matches);
     }
     narrow.addEventListener("change", adapt);
-    const timer = setTimeout(() => setPage((current) => current || 1), 2400);
+    opening.current = window.setTimeout(() => setPage(1), 2400);
     return () => {
-      clearTimeout(timer);
+      clearTimeout(opening.current);
       narrow.removeEventListener("change", adapt);
     };
   }, []);
@@ -36,6 +40,7 @@ export default function Book({ close }: { close: () => void }) {
   });
   return (
     <main className="reader">
+      <h1 className="sr-only">A birthday book for {birthday.name}</h1>
       <button
         className="exit"
         onClick={close}

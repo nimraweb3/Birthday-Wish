@@ -43,3 +43,8 @@ export const birthday = {
   ],
   signature: "With love, a friend",
 };
+
+export const count = Math.max(
+  birthday.photos.length,
+  birthday.notes.length + birthday.letter.length,
+);
