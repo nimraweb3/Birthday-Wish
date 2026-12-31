@@ -109,8 +109,8 @@ figcaption {
   margin-right: 16%;
   width: 72%;
   overflow-wrap: anywhere;
-  max-height: 108cqw;
-  overflow: auto;
+  max-height: 113cqw;
+  overflow: clip;
 }
 .laurel {
   width: 32cqw;
@@ -138,7 +138,9 @@ figcaption {
   color: var(--ink);
 }
 .finish {
-  font-size: 7cqw;
+  font-size: 6cqw;
+  display: block;
+  padding-bottom: 1cqw;
   line-height: 1;
   color: #86511a;
 }
