@@ -22,7 +22,7 @@ export default function Book({ close }: { close: () => void }) {
     setPosition((p) => Math.min(count, Math.max(1, p + by)));
   };
   useEffect(() => {
-    opening.current = window.setTimeout(() => setPosition(1), 480);
+    opening.current = window.setTimeout(() => setPosition((p) => p || 1), 480);
     function keys(e: KeyboardEvent) {
       if (dialog.current?.open) return;
       if (e.key === "ArrowRight") turn(1);
