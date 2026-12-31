@@ -32,7 +32,7 @@ export const birthday = {
     },
   ],
   notes: [
-    "I hope someone saves you the corner slice with all the frosting. You deserve it.",
+    "May this year be as kind to you as you are to everyone around you.",
     "May your camera roll fill up with blurry photos from nights you laughed too hard to hold the phone still.",
     "Here’s to more long drives, good news on ordinary Tuesdays, and plans that finally make it out of the group chat.",
   ],

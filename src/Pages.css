@@ -2,7 +2,6 @@
 .paper {
   height: 100%;
   width: 100%;
-  position: relative;
   text-align: center;
   display: flex;
   align-items: center;
@@ -15,107 +14,165 @@
   border-radius: 1% 2% 2% 1%;
   color: #ffe0a0;
   text-shadow: 0 2px 2px #320202;
-  box-shadow:
-    2px 1px #63131a,
-    5px 3px #ebc48b,
-    7px 4px #aa8149,
-    10px 6px #edd7a2,
-    13px 8px #520817;
 }
 .binding > * {
   margin-left: 6%;
   max-width: 72%;
 }
 .binding div {
-  font: 500 13cqw/0.98 var(--serif);
+  font: 500 11cqw/1.05 var(--serif);
   letter-spacing: -0.04em;
-  margin-top: 2%;
 }
 .binding em {
-  font: 5cqw var(--script);
-  margin-block: 2%;
-}
-.binding strong {
-  font: 400 9cqw/1.3 var(--script);
+  font:
+    italic 5cqw "Lora",
+    serif;
+  margin-block: 4%;
 }
 .binding small,
 .paper small {
-  font-size: 2.6cqw;
-  letter-spacing: 0.2em;
+  font-size: 2.9cqw;
+  font-weight: 400;
+  letter-spacing: 0.19em;
   text-transform: uppercase;
 }
-.binding small {
-  margin-top: 5%;
-}
 .paper {
-  background:
-    linear-gradient(90deg, transparent 78%, #71380812 92%, #41220055),
-    radial-gradient(ellipse, #fff7dc, #efdbaf 85%);
-  color: #432717;
-  box-shadow: inset 0 0 22px #8548003b;
+  background: url("/pages.webp") left center/200% 100% no-repeat;
+  color: var(--ink);
+  clip-path: inset(1.2% 0 2.2% 1% round 3% 0 0 3%);
 }
 .paper.right {
-  background:
-    linear-gradient(90deg, #3217005c, #71380812 8%, transparent 22%),
-    radial-gradient(ellipse, #fff7dc, #efdbaf 85%);
-}
-.paper:before {
-  content: "";
-  position: absolute;
-  inset: 4%;
-  border: 1px solid #9e6e3670;
-  outline: 1px solid #98662750;
-  outline-offset: 4px;
-  pointer-events: none;
+  background-position: right center;
+  clip-path: inset(1.2% 1% 2.2% 0 round 0 3% 3% 0);
 }
 figure {
-  margin: 0;
-  width: 74%;
+  margin: 0 0 0 16%;
+  width: 62%;
+  transform: rotate(-3deg);
+}
+.mount {
+  position: relative;
+  background: #fff5da;
+  padding: 2.1cqw;
+  box-shadow:
+    1px 5px 11px #32150455,
+    0 0 1px #512915;
 }
 figure img {
   width: 100%;
-  height: 91cqw;
+  aspect-ratio: 0.79;
   object-fit: cover;
   object-position: center 25%;
   display: block;
-  outline: 1px solid #825326;
-  outline-offset: 4px;
   filter: sepia(0.19);
-  box-shadow: 0 3px 9px #39190950;
 }
-figcaption,
-.passage em {
-  font: 500 7cqw/1.1 var(--pen);
-  margin-top: 5cqw;
-  color: #77251d;
-}
-.folio {
+.mount i {
   position: absolute;
-  bottom: 6%;
-  font: 500 4cqw var(--serif);
+  width: 8cqw;
+  aspect-ratio: 1;
+  background: linear-gradient(
+    135deg,
+    #301808,
+    #6e3d1e 40%,
+    #3d1a09 48%,
+    #ce934d 49%
+  );
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+.mount i:nth-of-type(1) {
+  left: -1px;
+  top: -1px;
+}
+.mount i:nth-of-type(2) {
+  right: -1px;
+  top: -1px;
+  rotate: 90deg;
+}
+.mount i:nth-of-type(3) {
+  right: -1px;
+  bottom: -1px;
+  rotate: 180deg;
+}
+.mount i:nth-of-type(4) {
+  left: -1px;
+  bottom: -1px;
+  rotate: 270deg;
+}
+figcaption {
+  font:
+    italic 5cqw/1.25 "Lora",
+    serif;
+  margin-top: 5cqw;
+  color: var(--ink);
 }
 .passage {
-  width: 76%;
-  max-height: 105cqw;
-  overflow: auto;
+  margin-right: 16%;
+  width: 72%;
   overflow-wrap: anywhere;
+  max-height: 108cqw;
+  overflow: auto;
+}
+.laurel {
+  width: 32cqw;
+  display: block;
+  margin: 0 auto 6cqw;
+  color: #875423;
 }
 .passage p {
-  font: 500 5.65cqw/1.26 var(--serif);
-  margin: 5cqw 0;
+  font:
+    400 5.25cqw/1.46 "Lora",
+    serif;
+  margin: 6cqw 0;
 }
-.passage em,
-.passage small {
+.passage > em,
+.passage strong {
   display: block;
+  font: italic 500 6cqw/1.22 var(--serif);
+  color: var(--red);
+  margin-top: 5cqw;
 }
-.ornament,
-.flourish {
-  display: block;
-  font-size: 9cqw;
-  color: #885328;
-  margin-bottom: 3cqw;
+.passage strong {
+  font-style: normal;
+  font-size: 6.7cqw;
+  letter-spacing: -0.035em;
+  color: var(--ink);
 }
-.flourish {
-  font-size: 4cqw;
-  margin-top: 6cqw;
+.finish {
+  font-size: 7cqw;
+  line-height: 1;
+  color: #86511a;
+}
+.title h2 {
+  font: 500 15.5cqw/0.99 var(--serif);
+  margin: 5cqw 0 0;
+  letter-spacing: -0.07em;
+  color: var(--red);
+}
+.title p {
+  font:
+    italic 4.1cqw/1.5 "Lora",
+    serif;
+  width: 90%;
+  margin: 5cqw auto;
+}
+dialog .paper {
+  background: none;
+  clip-path: none;
+  height: auto;
+}
+dialog .passage {
+  margin: 0;
+  width: 100%;
+  max-height: none;
+  padding: 0 6%;
+}
+dialog .passage p {
+  font-size: 20px;
+}
+dialog .passage small {
+  font-size: 12px;
+}
+dialog .passage strong,
+dialog .passage > em {
+  font-size: 24px;
 }
