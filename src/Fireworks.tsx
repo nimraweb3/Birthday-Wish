@@ -6,18 +6,18 @@ const gold = "#ffb957",
 // x, y, radius, delay in seconds, color
 type Burst = [number, number, number, number, string];
 const display: Burst[] = [
-  [0.135, 0.29, 0.19, 0, gold],
-  [0.855, 0.25, 0.175, 0.24, rose],
+  [0.12, 0.29, 0.19, 0, gold],
+  [0.88, 0.25, 0.175, 0.24, rose],
   [0.945, 0.53, 0.09, 1.65, gold],
   [0.07, 0.53, 0.09, 1.48, ice],
   [0.23, 0.13, 0.082, 2.4, rose],
   [0.77, 0.12, 0.09, 2.7, gold],
   [0.125, 0.31, 0.175, 3.35, rose],
-  [0.86, 0.32, 0.19, 3.6, gold],
+  [0.88, 0.32, 0.19, 3.6, gold],
   [0.925, 0.15, 0.095, 5.2, ice],
   [0.06, 0.16, 0.095, 5, gold],
-  [0.18, 0.56, 0.09, 5.8, gold],
-  [0.83, 0.56, 0.09, 6, rose],
+  [0.14, 0.56, 0.09, 5.8, gold],
+  [0.86, 0.56, 0.09, 6, rose],
 ];
 
 function paint(
@@ -34,7 +34,9 @@ function paint(
     if (t > 3.15 && t < 6.35) continue;
     const cx = x * w,
       cy = h * (mobile ? (y > 0.45 ? 0.74 : y * 0.64) : y);
-    const radius = size * Math.min(w, h * 1.55) * (mobile ? 1.5 : 1);
+    const radius =
+      size *
+      (mobile ? Math.min(w * 1.45, h * 0.72) : Math.min(w * 0.77, h * 1.32));
     if (t > 6.35) {
       const progress = (t - 6.35) / 0.65;
       const head = cy + (h * 0.85 - cy) * (1 - progress) ** 2;

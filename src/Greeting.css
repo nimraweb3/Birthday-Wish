@@ -103,7 +103,7 @@ h1 span {
 }
 @media (max-aspect-ratio: 92/100) {
   h1 {
-    font-size: 13.5vw;
+    font-size: min(13.5vw, 10.8vh);
   }
   h1 span {
     font-size: 0.98em;
