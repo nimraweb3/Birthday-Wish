@@ -1,29 +1,32 @@
-@import "@fontsource/cormorant-garamond/latin-500.css";
-@import "@fontsource/cormorant-garamond/latin-600.css";
-@import "@fontsource/great-vibes/latin-400.css";
-@import "@fontsource-variable/caveat/index.css";
-@import "@fontsource-variable/dm-sans/index.css";
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/fraunces/latin-500-italic.css";
+@import "@fontsource/lora/latin-400.css";
+@import "@fontsource/lora/latin-400-italic.css";
 :root {
-  --serif: "Cormorant Garamond", Georgia, serif;
-  --script: "Great Vibes", cursive;
-  --pen: "Caveat Variable", cursive;
-  --gold: #ffda96;
-  font-family: "DM Sans Variable", sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --ink: #502616;
+  --red: #801d28;
+  --gold: #ffe2a8;
+  font-family: "Lora", Georgia, serif;
   color: var(--gold);
-  background: #02091c;
+  background: #0b1d12;
 }
 body:before {
   content: "";
   position: fixed;
   inset: 0;
-  background: url("/lake.webp") center bottom/100% 100% no-repeat;
+  background: url("/desk.webp") center/100% 100% no-repeat;
   z-index: -1;
 }
 @media (max-aspect-ratio: 1/1) {
   body:before {
-    background-size: auto 73%;
-    background-position: 84% bottom;
-    mask-image: linear-gradient(transparent 27%, black 52%);
+    background-size: 100% 100%;
+    transform: rotate(90deg);
+    width: 100svh;
+    height: 100vw;
+    left: 50%;
+    top: 50%;
+    translate: -50% -50%;
   }
 }
 * {
@@ -34,6 +37,13 @@ h1,
 p {
   margin: 0;
 }
+canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
 button {
   color: inherit;
   font: inherit;
@@ -43,8 +53,20 @@ button {
   padding: 0;
 }
 button:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 6px;
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+.celebrate {
+  position: fixed;
+  right: 2vw;
+  bottom: 2vh;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #f0cf8b77;
+  background: #102218ce;
+  display: grid;
+  place-items: center;
 }
 @media (prefers-reduced-motion: reduce) {
   * {
