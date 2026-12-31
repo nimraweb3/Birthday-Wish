@@ -1,5 +1,5 @@
 // Change the text here and replace the pictures in public/photos.
-// The first two pictures also appear on the cover.
+// Each portrait faces a wish or a paragraph of the letter.
 export const birthday = {
   name: "Bilal Abbas Khan",
   date: "June 4, 1993",
