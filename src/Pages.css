@@ -1,0 +1,121 @@
+.binding,
+.paper {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  container-type: inline-size;
+}
+.binding {
+  background: #591312 url("/binding.webp") center/100% 100%;
+  border-radius: 1% 2% 2% 1%;
+  color: #ffe0a0;
+  text-shadow: 0 2px 2px #320202;
+  box-shadow:
+    2px 1px #63131a,
+    5px 3px #ebc48b,
+    7px 4px #aa8149,
+    10px 6px #edd7a2,
+    13px 8px #520817;
+}
+.binding > * {
+  margin-left: 6%;
+  max-width: 72%;
+}
+.binding div {
+  font: 500 13cqw/0.98 var(--serif);
+  letter-spacing: -0.04em;
+  margin-top: 2%;
+}
+.binding em {
+  font: 5cqw var(--script);
+  margin-block: 2%;
+}
+.binding strong {
+  font: 400 9cqw/1.3 var(--script);
+}
+.binding small,
+.paper small {
+  font-size: 2.6cqw;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.binding small {
+  margin-top: 5%;
+}
+.paper {
+  background:
+    linear-gradient(90deg, transparent 78%, #71380812 92%, #41220055),
+    radial-gradient(ellipse, #fff7dc, #efdbaf 85%);
+  color: #432717;
+  box-shadow: inset 0 0 22px #8548003b;
+}
+.paper.right {
+  background:
+    linear-gradient(90deg, #3217005c, #71380812 8%, transparent 22%),
+    radial-gradient(ellipse, #fff7dc, #efdbaf 85%);
+}
+.paper:before {
+  content: "";
+  position: absolute;
+  inset: 4%;
+  border: 1px solid #9e6e3670;
+  outline: 1px solid #98662750;
+  outline-offset: 4px;
+  pointer-events: none;
+}
+figure {
+  margin: 0;
+  width: 74%;
+}
+figure img {
+  width: 100%;
+  height: 91cqw;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+  outline: 1px solid #825326;
+  outline-offset: 4px;
+  filter: sepia(0.19);
+  box-shadow: 0 3px 9px #39190950;
+}
+figcaption,
+.passage em {
+  font: 500 7cqw/1.1 var(--pen);
+  margin-top: 5cqw;
+  color: #77251d;
+}
+.folio {
+  position: absolute;
+  bottom: 6%;
+  font: 500 4cqw var(--serif);
+}
+.passage {
+  width: 76%;
+  max-height: 105cqw;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.passage p {
+  font: 500 5.65cqw/1.26 var(--serif);
+  margin: 5cqw 0;
+}
+.passage em,
+.passage small {
+  display: block;
+}
+.ornament,
+.flourish {
+  display: block;
+  font-size: 9cqw;
+  color: #885328;
+  margin-bottom: 3cqw;
+}
+.flourish {
+  font-size: 4cqw;
+  margin-top: 6cqw;
+}
